@@ -97,7 +97,7 @@ export default function About() {
           {/* Right Column: Narrative Presentation */}
           <div className="lg:col-span-6 space-y-6 text-cream-100/90 text-lg leading-relaxed font-sans gsap-about-item">
             <p className="first-letter:text-5xl first-letter:font-serif first-letter:italic first-letter:text-gold-400 first-letter:mr-3 first-letter:float-left">
-              Développeur passionné par le web et l'automatisation par intelligence artificielle, je conçois des applications hautement performantes, élégantes et sur mesure. Mon objectif principal est de transformer des besoins fonctionnels complexes en expériences utilisateur fludiques, robustes et intelligentes.
+              Développeur passionné par le web et l'automatisation par intelligence artificielle, je conçois des applications hautement performantes, élégantes et sur mesure. Mon objectif principal est de transformer des besoins fonctionnels complexes en expériences utilisateur fluides, robustes et intelligentes.
             </p>
             <p className="text-cream-200/80">
               Fort d'un parcours autodidacte exemplaire enrichi par des certifications reconnues (Mimo.org, SoloLearn) et un diplôme technique en Électronique (BT), je possède une double compétence rare. Je comprends la couche matérielle comme les abstractions applicatives les plus élevées.

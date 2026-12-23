@@ -118,7 +118,7 @@ export default function CvModal({ isOpen, onClose }) {
             <div className="space-y-1.5 font-mono text-xs text-cream-100/70 shrink-0 border-l-2 border-gold-500/30 pl-4">
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-gold-400" />
-                <span>mrcoulibaly0102@gmail.com</span>
+                <span>madoutech1@gmail.com</span>
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-gold-400" />

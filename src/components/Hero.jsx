@@ -73,12 +73,12 @@ export default function Hero({ onOpenCv }) {
         <div className="gsap-hero-item flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-mono text-cream-100/70 mb-10 py-3 px-6 rounded-2xl bg-charcoal-850/60 border border-gold-500/10 backdrop-blur-md">
           <div className="flex items-center gap-2">
             <Terminal className="w-4 h-4 text-gold-400" />
-            <span>[3+] ans d'autodidacte & Tech</span>
+            <span>3+ ans d'autodidacte & Tech</span>
           </div>
           <span className="text-gold-500/40 hidden sm:inline">•</span>
           <div className="flex items-center gap-2">
             <Bot className="w-4 h-4 text-gold-400" />
-            <span>[Symfony, Docker, N8N, Claude Code]</span>
+            <span>Symfony, Docker, N8N, Claude Code</span>
           </div>
           <span className="text-gold-500/40 hidden sm:inline">•</span>
           <div className="flex items-center gap-2">

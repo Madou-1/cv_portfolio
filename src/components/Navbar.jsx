@@ -20,6 +20,7 @@ export default function Navbar({ onOpenCv }) {
   const navLinks = [
     { name: 'À propos', href: '#about' },
     { name: 'Expérience', href: '#experience' },
+    { name: 'Projets', href: '#projects' },
     { name: 'Compétences', href: '#skills' },
     { name: 'Formation', href: '#education' },
     { name: 'Contact', href: '#contact' },
