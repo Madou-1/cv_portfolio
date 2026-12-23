@@ -231,7 +231,7 @@ export default function Contact({ onOpenCv }) {
                   <GithubIcon className="w-5 h-5" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/mamadou-coulibaly-284788338"
+                  href="https://www.linkedin.com/in/mamadou-coulibaly-dev/"
                   target="_blank"
                   rel="noreferrer"
                   className="w-10 h-10 rounded-full bg-charcoal-900 border border-gold-500/20 flex items-center justify-center text-cream-100 hover:text-gold-400 hover:border-gold-400 transition-all hover:scale-110"
