@@ -70,7 +70,7 @@ export default function Contact({ onOpenCv }) {
         }
       } else {
         // Envoi alternatif via Formspree / API direct ou mailto fallback
-        const mailtoLink = `mailto:mrcoulibaly0102@gmail.com?subject=${encodeURIComponent(
+        const mailtoLink = `mailto:madoutech1@gmail.com?subject=${encodeURIComponent(
           formData.subject || `Message Portfolio de ${formData.name}`
         )}&body=${encodeURIComponent(
           `Nom: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
@@ -133,8 +133,8 @@ export default function Contact({ onOpenCv }) {
     {
       icon: Mail,
       label: 'Adresse Email',
-      value: 'mrcoulibaly0102@gmail.com',
-      action: () => copyToClipboard('mrcoulibaly0102@gmail.com'),
+      value: 'madoutech1@gmail.com',
+      action: () => copyToClipboard('madoutech1@gmail.com'),
       actionLabel: copiedEmail ? 'Copié !' : 'Copier',
     },
     {
